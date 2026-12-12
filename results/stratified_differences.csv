@@ -1,0 +1,5 @@
+a,b,diff,lo,hi,p
+clinical + image,"clinical (age, sex, 12 symptoms)",0.029916897506925277,-0.012188365650969483,0.06871191135734074,0.152
+acquisition + clinical + image,acquisition + clinical,0.02216066481994461,-0.014958448753462528,0.0537534626038781,0.214
+"clinical (age, sex, 12 symptoms)","acquisition only (year, department, dose)",0.13074792243767308,0.04926592797783933,0.2100069252077562,0.0
+"image (ResNet-18, all lung tiles)",image (lesion tiles only),-0.002216066481994461,-0.07314404432132968,0.06594182825484758,0.968

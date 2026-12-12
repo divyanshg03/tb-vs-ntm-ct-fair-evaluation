@@ -1,0 +1,12 @@
+﻿BC stage 1 logistic regression               0.642 [0.577, 0.705]
+BC stage 2 + random forest                   0.626 [0.555, 0.691]
+BC stage 3 + CatBoost                        0.627 [0.556, 0.694]
+BX stage 1 logistic regression               0.698 [0.630, 0.763]
+BX stage 2 + random forest                   0.704 [0.636, 0.770]
+BX stage 3 + CatBoost                        0.699 [0.631, 0.764]
+A (reference clinical)                       0.641 [0.576, 0.705]
+   BC minus A: -0.014 [-0.048, +0.018] p=0.389  does not clear rule 2
+equal-weight A + C_mean (reference stack)    0.695 [0.630, 0.754]
+BC + C_mean (equal weight)                   0.688 [0.623, 0.748]
+   (BC + C_mean) minus (A + C_mean): -0.007 [-0.033, +0.016] p=0.569  does not clear rule 2
+   BX minus (A + C_mean): +0.004 [-0.031, +0.040] p=0.800  does not clear rule 2

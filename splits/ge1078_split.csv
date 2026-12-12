@@ -1,0 +1,1079 @@
+case,y,month,period,role2,old_role,fresh,fold_s0,fold_s1,fold_s2,fold_s3,fold_s4
+NTM_Case_028,1,2018-06,dev2,dev,dev,1,3,0,2,2,0
+NTM_Case_041,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_042,1,2017-08,dev2,dev,dev,1,3,4,2,1,3
+NTM_Case_043,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_044,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_045,1,2018-05,dev2,dev,dev,1,2,1,3,3,0
+NTM_Case_047,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_048,1,2018-03,dev2,dev,dev,1,3,2,0,2,4
+NTM_Case_049,1,2018-04,dev2,dev,dev,1,2,3,3,2,2
+NTM_Case_050,1,2018-04,dev2,dev,dev,1,3,1,2,1,3
+NTM_Case_052,1,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_053,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_054,1,2017-12,dev2,dev,dev,1,3,0,1,2,2
+NTM_Case_055,1,2018-07,dev2,dev,dev,1,3,4,2,3,0
+NTM_Case_056,1,2017-02,dev2,dev,extra_train,1,0,1,0,2,4
+NTM_Case_059,1,2017-06,dev2,dev,dev,1,1,1,1,2,0
+NTM_Case_060,1,2018-07,dev2,dev,dev,1,4,2,2,3,2
+NTM_Case_061,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_062,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_065,1,2015-11,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_066,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_067,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_068,1,2017-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_069,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_070,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_071,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_072,1,2017-10,dev2,dev,dev,1,2,0,2,2,0
+NTM_Case_073,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_074,1,2018-07,dev2,dev,dev,1,3,1,1,1,3
+NTM_Case_075,1,2017-08,dev2,dev,dev,1,4,4,4,4,2
+NTM_Case_077,1,2017-08,dev2,dev,dev,1,0,4,2,0,1
+NTM_Case_081,1,2017-08,dev2,dev,dev,1,1,1,0,1,0
+NTM_Case_082,1,2017-09,dev2,dev,dev,1,2,1,3,4,3
+NTM_Case_085,1,2019-04,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_086,1,2015-10,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_087,1,2016-09,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_088,1,2018-01,dev2,dev,dev,1,0,1,1,3,3
+NTM_Case_090,1,2018-05,dev2,dev,dev,1,2,2,1,3,4
+NTM_Case_091,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_092,1,2018-05,dev2,dev,dev,1,4,4,3,4,1
+NTM_Case_093,1,2017-11,dev2,dev,dev,1,0,1,2,0,0
+NTM_Case_094,1,2018-02,dev2,dev,dev,1,1,3,3,4,4
+NTM_Case_095,1,2018-04,dev2,dev,dev,1,1,2,1,2,1
+NTM_Case_096,1,2018-03,dev2,dev,dev,1,1,4,0,4,3
+NTM_Case_099,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_100,1,2018-03,dev2,dev,dev,1,4,2,2,1,1
+NTM_Case_101,1,2017-02,dev2,dev,extra_train,1,3,2,0,4,2
+NTM_Case_108,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_109,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_110,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_114,1,2015-03,dev2,dev,dev,1,4,2,3,3,4
+NTM_Case_136,1,2014-04,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_141,1,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_143,1,2018-07,dev2,dev,dev,1,4,3,3,0,4
+NTM_Case_145,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_146,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_147,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_148,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_149,1,2016-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_151,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_152,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_153,1,2017-02,dev2,dev,extra_train,1,1,4,1,2,0
+NTM_Case_156,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_157,1,2017-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_158,1,2019-04,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_159,1,2017-10,dev2,dev,dev,1,1,4,1,4,3
+NTM_Case_160,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_161,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_162,1,2018-06,dev2,dev,dev,1,0,3,3,1,1
+NTM_Case_163,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_164,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_165,1,2017-10,dev2,dev,dev,1,4,0,4,1,1
+NTM_Case_168,1,2018-05,dev2,dev,dev,1,1,0,1,1,3
+NTM_Case_169,1,2017-08,dev2,dev,dev,1,2,0,1,3,2
+NTM_Case_170,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_171,1,2016-08,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_172,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_174,1,2017-12,dev2,dev,dev,1,2,1,2,1,3
+NTM_Case_175,1,2016-04,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_176,1,2016-11,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_177,1,2018-08,dev2,dev,dev,1,3,3,0,4,3
+NTM_Case_178,1,2018-05,dev2,dev,dev,1,0,3,4,2,3
+NTM_Case_181,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_182,1,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_183,1,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_184,1,2017-09,dev2,dev,dev,1,3,0,1,3,4
+NTM_Case_206,1,2019-04,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_207,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_209,1,2018-06,dev2,dev,dev,1,1,1,4,3,2
+NTM_Case_210,1,2016-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_212,1,2018-01,dev2,dev,dev,1,2,2,2,2,4
+NTM_Case_216,1,2018-01,dev2,dev,dev,1,1,3,2,1,3
+NTM_Case_217,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_218,1,2017-11,dev2,dev,dev,1,1,2,0,0,2
+NTM_Case_220,1,2018-08,dev2,dev,dev,1,2,4,1,0,1
+NTM_Case_223,1,2018-06,dev2,dev,dev,1,0,2,4,4,3
+NTM_Case_224,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_228,1,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_229,1,2018-05,dev2,dev,dev,1,4,2,2,0,2
+NTM_Case_230,1,2018-03,dev2,dev,dev,1,3,0,1,3,1
+NTM_Case_232,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_233,1,2018-01,dev2,dev,dev,1,4,4,4,0,2
+NTM_Case_235,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_236,1,2018-04,dev2,dev,dev,1,4,0,0,0,4
+NTM_Case_238,1,2017-06,dev2,dev,dev,1,0,3,3,0,1
+NTM_Case_239,1,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_241,1,2019-04,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_244,1,2018-07,dev2,dev,dev,1,1,1,4,2,1
+NTM_Case_247,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_251,1,2017-08,dev2,dev,dev,1,1,3,4,3,3
+NTM_Case_254,1,2018-03,dev2,dev,dev,1,1,3,3,1,2
+NTM_Case_255,1,2018-07,dev2,dev,dev,1,0,0,3,4,3
+NTM_Case_272,1,2016-08,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_274,1,2018-04,dev2,dev,dev,1,4,0,2,3,0
+NTM_Case_275,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_276,1,2016-02,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_277,1,2017-06,dev2,dev,dev,1,4,0,2,1,4
+NTM_Case_278,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_279,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_280,1,2017-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_281,1,2017-08,dev2,dev,dev,1,4,1,0,2,4
+NTM_Case_282,1,2018-03,dev2,dev,dev,1,2,1,2,2,4
+NTM_Case_284,1,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_285,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_289,1,2016-06,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_291,1,2017-09,dev2,dev,dev,1,1,3,2,0,0
+NTM_Case_292,1,2017-09,dev2,dev,dev,1,4,4,4,3,4
+NTM_Case_293,1,2018-08,dev2,dev,dev,1,0,1,2,1,0
+NTM_Case_298,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_300,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_302,1,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_305,1,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_307,1,2015-01,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_309,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_310,1,2017-03,dev2,dev,dev,1,0,2,0,2,4
+NTM_Case_311,1,2016-04,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_312,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_313,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_314,1,2016-10,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_315,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_316,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_317,1,2018-01,dev2,dev,dev,1,3,0,3,3,1
+NTM_Case_318,1,2014-12,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_319,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_320,1,2017-08,dev2,dev,dev,1,3,0,3,4,4
+NTM_Case_321,1,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_322,1,2017-11,dev2,dev,dev,1,4,3,4,4,4
+NTM_Case_324,1,2018-02,dev2,dev,dev,1,4,4,4,1,2
+NTM_Case_326,1,2017-09,dev2,dev,dev,1,3,2,4,1,1
+NTM_Case_327,1,2019-04,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_328,1,2017-02,dev2,dev,extra_train,1,3,0,1,1,1
+NTM_Case_329,1,2017-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_330,1,2017-09,dev2,dev,dev,1,4,3,2,2,2
+NTM_Case_331,1,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_332,1,2017-02,dev2,dev,extra_train,1,2,3,4,1,3
+NTM_Case_333,1,2018-05,dev2,dev,dev,1,3,0,0,2,2
+NTM_Case_334,1,2015-11,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_336,1,2017-05,dev2,dev,extra_train,1,3,3,4,2,3
+NTM_Case_337,1,2017-03,dev2,dev,dev,1,3,4,4,0,3
+NTM_Case_338,1,2017-03,dev2,dev,dev,1,1,4,2,3,3
+NTM_Case_339,1,2016-11,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_340,1,2017-04,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_341,1,2017-01,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_342,1,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_343,1,2018-08,dev2,dev,dev,1,1,0,4,2,2
+NTM_Case_344,1,2017-05,dev2,dev,extra_train,1,0,2,1,0,2
+NTM_Case_345,1,2017-06,dev2,dev,dev,1,3,4,0,4,2
+NTM_Case_346,1,2017-10,dev2,dev,dev,1,0,1,3,0,2
+NTM_Case_347,1,2018-05,dev2,dev,dev,1,1,4,2,1,4
+NTM_Case_348,1,2018-04,dev2,dev,dev,1,2,1,4,0,1
+NTM_Case_349,1,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_350,1,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_351,1,2018-03,dev2,dev,dev,1,3,0,3,0,2
+NTM_Case_352,1,2017-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_354,1,2016-11,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_356,1,2018-02,dev2,dev,dev,1,0,0,0,0,1
+NTM_Case_357,1,2017-03,dev2,dev,dev,1,4,0,3,1,1
+NTM_Case_359,1,2018-04,dev2,dev,dev,1,3,4,0,4,2
+NTM_Case_360,1,2017-09,dev2,dev,dev,1,0,2,3,2,3
+NTM_Case_361,1,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_362,1,2018-01,dev2,dev,dev,1,3,1,3,2,4
+NTM_Case_363,1,2018-01,dev2,dev,dev,1,4,2,0,4,0
+NTM_Case_364,1,2017-06,dev2,dev,dev,1,1,2,4,4,2
+NTM_Case_365,1,2018-06,dev2,dev,dev,1,4,2,0,4,0
+NTM_Case_366,1,2017-11,dev2,dev,dev,1,2,4,3,1,1
+NTM_Case_367,1,2017-05,dev2,dev,extra_train,1,2,4,2,1,1
+NTM_Case_368,1,2017-03,dev2,dev,dev,1,0,0,2,4,0
+NTM_Case_369,1,2017-03,dev2,dev,dev,1,1,3,1,4,2
+NTM_Case_370,1,2018-06,dev2,dev,dev,1,2,3,1,3,4
+NTM_Case_371,1,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_373,1,2018-03,dev2,dev,dev,1,4,1,4,4,3
+NTM_Case_374,1,2017-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_375,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_377,1,2016-10,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_378,1,2017-08,dev2,dev,dev,1,1,2,3,0,1
+NTM_Case_379,1,2015-01,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_381,1,2018-03,dev2,dev,dev,1,4,1,4,3,4
+NTM_Case_382,1,2017-11,dev2,dev,dev,1,3,0,0,3,2
+NTM_Case_383,1,2017-02,dev2,dev,extra_train,1,2,4,2,0,3
+NTM_Case_384,1,2017-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_385,1,2018-02,dev2,dev,dev,1,2,2,1,3,0
+NTM_Case_386,1,2017-11,dev2,dev,dev,1,1,0,1,1,3
+NTM_Case_388,1,2017-10,dev2,dev,dev,1,1,1,0,2,4
+NTM_Case_389,1,2017-10,dev2,dev,dev,1,3,4,1,1,2
+NTM_Case_390,1,2018-07,dev2,dev,dev,1,2,2,0,2,4
+NTM_Case_391,1,2018-04,dev2,dev,dev,1,0,2,1,3,4
+NTM_Case_392,1,2017-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_393,1,2016-06,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_394,1,2017-06,dev2,dev,dev,1,3,3,1,2,4
+NTM_Case_395,1,2017-08,dev2,dev,dev,1,0,1,0,0,3
+NTM_Case_396,1,2018-03,dev2,dev,dev,1,0,3,2,3,0
+NTM_Case_397,1,2018-03,dev2,dev,dev,1,2,4,1,2,3
+NTM_Case_398,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_399,1,2017-03,dev2,dev,dev,1,3,1,1,1,1
+NTM_Case_400,1,2017-03,dev2,dev,dev,1,2,1,0,2,2
+NTM_Case_401,1,2017-06,dev2,dev,dev,1,2,4,3,0,3
+NTM_Case_402,1,2017-05,dev2,dev,extra_train,1,1,1,3,4,0
+NTM_Case_403,1,2017-05,dev2,dev,extra_train,1,4,0,0,3,4
+NTM_Case_404,1,2019-03,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_405,1,2019-01,test2,test,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_406,1,2017-08,dev2,dev,dev,1,3,2,1,2,0
+NTM_Case_407,1,2017-03,dev2,dev,dev,1,2,3,4,0,0
+NTM_Case_408,1,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_409,1,2017-06,dev2,dev,dev,1,2,2,0,1,0
+NTM_Case_410,1,2017-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_411,1,2017-06,dev2,dev,dev,1,4,1,4,3,1
+NTM_Case_413,1,2018-05,dev2,dev,dev,1,3,1,0,0,1
+NTM_Case_414,1,2017-04,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_416,1,2018-04,dev2,dev,dev,1,1,4,3,1,3
+NTM_Case_417,1,2015-06,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_418,1,2017-09,dev2,dev,dev,1,0,1,0,4,0
+NTM_Case_419,1,2017-02,dev2,dev,extra_train,1,1,1,3,3,1
+NTM_Case_420,1,2017-07,dev2,dev_unmatched,extra_train,1,-1,-1,-1,-1,-1
+NTM_Case_421,1,2018-03,dev2,dev,dev,1,0,2,3,0,0
+NTM_Case_422,1,2017-10,dev2,dev,dev,1,3,3,0,3,1
+NTM_Case_423,1,2018-06,dev2,dev,dev,1,4,4,3,0,4
+NTM_Case_424,1,2017-10,dev2,dev,dev,1,2,2,2,0,3
+NTM_Case_425,1,2017-02,dev2,dev,extra_train,1,4,0,2,0,2
+NTM_Case_426,1,2017-08,dev2,dev,dev,1,2,0,1,1,2
+NTM_Case_427,1,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+NTM_Case_428,1,2017-08,dev2,dev,dev,1,2,3,2,2,1
+NTM_Case_429,1,2017-11,dev2,dev,dev,1,2,4,1,2,1
+NTM_Case_430,1,2017-06,dev2,dev,dev,1,0,0,2,3,3
+TB_TB_001,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_002,0,2018-01,dev2,dev,dev,1,3,2,3,1,4
+TB_TB_003,0,2018-04,dev2,dev,dev,1,4,0,0,4,2
+TB_TB_004,0,2017-11,dev2,dev,dev,1,4,3,3,0,1
+TB_TB_005,0,2018-01,dev2,dev,dev,1,1,3,1,1,1
+TB_TB_006,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_008,0,2018-03,dev2,dev,dev,1,1,0,4,4,2
+TB_TB_009,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_010,0,2018-08,dev2,dev,dev,1,4,3,4,4,1
+TB_TB_011,0,2018-03,dev2,dev,dev,1,1,3,0,3,1
+TB_TB_012,0,2018-05,dev2,dev,dev,1,4,4,3,4,2
+TB_TB_013,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_014,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_015,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_016,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_017,0,2018-02,dev2,dev,dev,1,2,0,0,0,4
+TB_TB_018,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_019,0,2018-04,dev2,dev,dev,1,3,3,0,4,4
+TB_TB_020,0,2018-02,dev2,dev,dev,1,3,3,2,0,4
+TB_TB_021,0,2017-12,dev2,dev,dev,1,4,4,0,1,0
+TB_TB_022,0,2018-03,dev2,dev,dev,1,4,0,2,4,0
+TB_TB_023,0,2018-03,dev2,dev,dev,1,4,3,1,2,3
+TB_TB_025,0,2017-12,dev2,dev,dev,1,3,4,0,4,0
+TB_TB_026,0,2018-02,dev2,dev,dev,1,4,0,0,0,1
+TB_TB_027,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_028,0,2017-12,dev2,dev,dev,1,2,0,4,4,2
+TB_TB_029,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_030,0,2018-01,dev2,dev,dev,1,3,2,4,4,4
+TB_TB_031,0,2018-01,dev2,dev,dev,1,4,4,2,2,3
+TB_TB_032,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_033,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_034,0,2018-03,dev2,dev,dev,1,3,4,2,4,4
+TB_TB_035,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_036,0,2017-12,dev2,dev,dev,1,2,4,0,3,3
+TB_TB_037,0,2018-06,dev2,dev,dev,1,3,1,0,2,4
+TB_TB_038,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_039,0,2018-02,dev2,dev,dev,1,1,1,1,2,1
+TB_TB_040,0,2018-02,dev2,dev,dev,1,0,1,0,1,0
+TB_TB_042,0,2018-04,dev2,dev,dev,1,1,4,1,2,3
+TB_TB_043,0,2017-12,dev2,dev,dev,1,0,0,3,4,2
+TB_TB_044,0,2018-05,dev2,dev,dev,1,3,2,3,1,0
+TB_TB_045,0,2017-12,dev2,dev,dev,1,2,3,0,2,1
+TB_TB_046,0,2017-03,dev2,dev,dev,1,4,2,3,3,4
+TB_TB_047,0,2018-02,dev2,dev,dev,1,4,3,4,4,0
+TB_TB_048,0,2018-08,dev2,dev,dev,1,1,1,4,3,1
+TB_TB_049,0,2017-06,dev2,dev,dev,1,0,3,4,4,0
+TB_TB_051,0,2018-04,dev2,dev,dev,1,3,2,1,3,3
+TB_TB_052,0,2018-07,dev2,dev,dev,1,3,1,3,0,0
+TB_TB_053,0,2018-08,dev2,dev,dev,1,2,3,1,0,2
+TB_TB_054,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_055,0,2017-12,dev2,dev,dev,1,0,4,3,3,0
+TB_TB_056,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_057,0,2018-01,dev2,dev,dev,1,0,3,1,2,0
+TB_TB_058,0,2018-05,dev2,dev,dev,1,3,1,3,4,0
+TB_TB_059,0,2018-02,dev2,dev,dev,1,2,0,2,3,0
+TB_TB_060,0,2018-03,dev2,dev,dev,1,3,1,0,4,0
+TB_TB_061,0,2018-02,dev2,dev,dev,1,2,0,3,3,1
+TB_TB_062,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_063,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_064,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_066,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_067,0,2018-04,dev2,dev,dev,1,4,0,2,2,0
+TB_TB_068,0,2018-04,dev2,dev,dev,1,0,1,0,3,2
+TB_TB_069,0,2018-03,dev2,dev,dev,1,2,2,2,4,4
+TB_TB_070,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_071,0,2018-04,dev2,dev,dev,1,4,3,4,3,1
+TB_TB_072,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_073,0,2017-11,dev2,dev,dev,1,3,0,4,2,1
+TB_TB_074,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_075,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_076,0,2018-04,dev2,dev,dev,1,4,1,3,3,1
+TB_TB_077,0,2018-05,dev2,dev,dev,1,1,2,4,1,3
+TB_TB_078,0,2018-06,dev2,dev,dev,1,3,4,0,3,1
+TB_TB_079,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_080,0,2018-05,dev2,dev,dev,1,0,0,0,0,0
+TB_TB_081,0,2018-04,dev2,dev,dev,1,1,4,4,1,0
+TB_TB_082,0,2018-01,dev2,dev,dev,1,0,3,0,4,3
+TB_TB_083,0,2018-06,dev2,dev,dev,1,3,3,3,1,2
+TB_TB_084,0,2018-02,dev2,dev,dev,1,4,1,3,0,2
+TB_TB_085,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_086,0,2018-05,dev2,dev,dev,1,2,2,4,4,0
+TB_TB_087,0,2018-01,dev2,dev,dev,1,3,3,0,1,2
+TB_TB_088,0,2018-04,dev2,dev,dev,1,4,0,2,1,2
+TB_TB_089,0,2018-04,dev2,dev,dev,1,2,0,0,4,2
+TB_TB_090,0,2018-07,dev2,dev,dev,1,1,2,2,1,3
+TB_TB_091,0,2017-11,dev2,dev,dev,1,4,1,4,0,0
+TB_TB_092,0,2017-08,dev2,dev,dev,1,0,1,4,1,3
+TB_TB_093,0,2018-02,dev2,dev,dev,1,4,3,1,2,3
+TB_TB_094,0,2017-11,dev2,dev,dev,1,0,4,4,1,2
+TB_TB_095,0,2018-06,dev2,dev,dev,1,0,2,3,2,0
+TB_TB_096,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_097,0,2018-03,dev2,dev,dev,1,0,1,4,2,4
+TB_TB_098,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_099,0,2018-05,dev2,dev,dev,1,1,0,0,0,4
+TB_TB_100,0,2018-03,dev2,dev,dev,1,3,4,3,0,3
+TB_TB_101,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_102,0,2018-03,dev2,dev,dev,1,0,2,1,1,3
+TB_TB_103,0,2017-12,dev2,dev,dev,1,1,1,2,2,4
+TB_TB_104,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_105,0,2019-02,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_106,0,2018-03,dev2,dev,dev,1,1,0,2,1,2
+TB_TB_107,0,2018-02,dev2,dev,dev,1,3,4,0,3,2
+TB_TB_108,0,2018-06,dev2,dev,dev,1,3,1,1,0,0
+TB_TB_109,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_110,0,2018-03,dev2,dev,dev,1,0,1,1,4,3
+TB_TB_111,0,2018-01,dev2,dev,dev,1,4,1,2,3,1
+TB_TB_112,0,2018-02,dev2,dev,dev,1,1,4,1,0,1
+TB_TB_114,0,2018-05,dev2,dev,dev,1,2,3,1,1,0
+TB_TB_115,0,2017-11,dev2,dev,dev,1,2,0,0,2,2
+TB_TB_116,0,2018-01,dev2,dev,dev,1,3,4,1,0,2
+TB_TB_117,0,2017-12,dev2,dev,dev,1,0,1,1,3,4
+TB_TB_118,0,2018-05,dev2,dev,dev,1,0,1,2,2,4
+TB_TB_119,0,2018-02,dev2,dev,dev,1,4,0,0,3,4
+TB_TB_120,0,2018-07,dev2,dev,dev,1,4,2,4,3,1
+TB_TB_121,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_122,0,2018-01,dev2,dev,dev,1,4,2,4,3,2
+TB_TB_123,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_124,0,2018-02,dev2,dev,dev,1,1,3,2,0,0
+TB_TB_125,0,2018-01,dev2,dev,dev,1,2,3,3,2,3
+TB_TB_126,0,2018-03,dev2,dev,dev,1,2,0,1,1,3
+TB_TB_127,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_128,0,2018-07,dev2,dev,dev,1,2,4,0,0,2
+TB_TB_129,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_130,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_131,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_132,0,2018-06,dev2,dev,dev,1,1,4,0,1,2
+TB_TB_133,0,2018-01,dev2,dev,dev,1,2,1,0,0,1
+TB_TB_134,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_135,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_136,0,2018-02,dev2,dev,dev,1,2,0,1,2,0
+TB_TB_137,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_138,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_139,0,2018-04,dev2,dev,dev,1,3,1,3,0,1
+TB_TB_140,0,2018-02,dev2,dev,dev,1,1,3,4,4,1
+TB_TB_141,0,2018-04,dev2,dev,dev,1,2,3,2,1,4
+TB_TB_142,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_143,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_144,0,2018-05,dev2,dev,dev,1,0,0,3,0,0
+TB_TB_145,0,2018-07,dev2,dev,dev,1,0,1,2,1,1
+TB_TB_146,0,2017-12,dev2,dev,dev,1,4,4,1,3,4
+TB_TB_147,0,2018-04,dev2,dev,dev,1,1,0,2,3,2
+TB_TB_148,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_149,0,2018-06,dev2,dev,dev,1,4,3,4,2,3
+TB_TB_150,0,2018-06,dev2,dev,dev,1,0,2,1,0,0
+TB_TB_151,0,2018-03,dev2,dev,dev,1,4,0,4,2,2
+TB_TB_152,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_153,0,2018-08,dev2,dev,dev,1,1,2,2,0,0
+TB_TB_156,0,2018-01,dev2,dev,dev,1,1,4,3,3,2
+TB_TB_157,0,2017-11,dev2,dev,dev,1,3,2,2,2,2
+TB_TB_158,0,2018-02,dev2,dev,dev,1,0,4,1,2,3
+TB_TB_159,0,2017-12,dev2,dev,dev,1,1,0,2,1,3
+TB_TB_160,0,2017-12,dev2,dev,dev,1,3,0,2,4,3
+TB_TB_161,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_162,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_163,0,2018-02,dev2,dev,not in v1 cohort,1,0,2,3,1,3
+TB_TB_164,0,2018-04,dev2,dev,dev,1,4,4,4,2,4
+TB_TB_165,0,2018-04,dev2,dev,not in v1 cohort,1,1,0,4,0,4
+TB_TB_167,0,2018-04,dev2,dev,not in v1 cohort,1,1,2,4,0,4
+TB_TB_168,0,2018-08,dev2,dev,not in v1 cohort,1,4,3,4,1,4
+TB_TB_169,0,2017-11,dev2,dev,not in v1 cohort,1,3,2,3,1,0
+TB_TB_170,0,2017-12,dev2,dev,not in v1 cohort,1,2,1,2,0,3
+TB_TB_171,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_172,0,2018-08,dev2,dev,dev,1,4,2,0,0,4
+TB_TB_173,0,2018-03,dev2,dev,not in v1 cohort,1,0,2,1,2,1
+TB_TB_174,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_175,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_176,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_177,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_178,0,2018-03,dev2,dev,dev,1,4,0,2,1,4
+TB_TB_179,0,2017-12,dev2,dev,not in v1 cohort,1,3,2,0,2,2
+TB_TB_180,0,2017-11,dev2,dev,not in v1 cohort,1,3,0,0,1,4
+TB_TB_181,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_182,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_183,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_184,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_185,0,2018-05,dev2,dev,not in v1 cohort,1,3,1,4,2,0
+TB_TB_186,0,2018-07,dev2,dev,not in v1 cohort,1,3,3,3,4,4
+TB_TB_187,0,2018-05,dev2,dev,not in v1 cohort,1,4,2,4,2,1
+TB_TB_188,0,2018-05,dev2,dev,not in v1 cohort,1,1,2,2,4,1
+TB_TB_189,0,2018-01,dev2,dev,not in v1 cohort,1,0,3,3,4,4
+TB_TB_190,0,2018-07,dev2,dev,not in v1 cohort,1,3,0,0,3,1
+TB_TB_191,0,2018-04,dev2,dev,not in v1 cohort,1,1,3,3,2,0
+TB_TB_192,0,2018-04,dev2,dev,not in v1 cohort,1,1,1,2,4,4
+TB_TB_193,0,2018-01,dev2,dev,not in v1 cohort,1,4,0,3,0,3
+TB_TB_194,0,2018-01,dev2,dev,not in v1 cohort,1,2,2,0,2,0
+TB_TB_195,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_196,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_197,0,2018-01,dev2,dev,not in v1 cohort,1,2,1,0,2,3
+TB_TB_198,0,2018-01,dev2,dev,not in v1 cohort,1,1,4,2,0,0
+TB_TB_200,0,2018-04,dev2,dev,not in v1 cohort,1,0,2,4,4,4
+TB_TB_201,0,2018-06,dev2,dev,not in v1 cohort,1,4,2,0,1,2
+TB_TB_202,0,2017-08,dev2,dev,dev,1,3,3,0,4,4
+TB_TB_203,0,2018-04,dev2,dev,not in v1 cohort,1,3,1,4,1,1
+TB_TB_204,0,2018-05,dev2,dev,not in v1 cohort,1,1,0,3,4,1
+TB_TB_205,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_206,0,2018-01,dev2,dev,not in v1 cohort,1,3,1,4,3,2
+TB_TB_207,0,2018-02,dev2,dev,not in v1 cohort,1,1,2,1,1,4
+TB_TB_208,0,2018-05,dev2,dev,not in v1 cohort,1,4,1,4,3,3
+TB_TB_209,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_210,0,2018-06,dev2,dev,not in v1 cohort,1,0,0,2,3,4
+TB_TB_211,0,2018-05,dev2,dev,not in v1 cohort,1,3,0,4,3,3
+TB_TB_212,0,2017-12,dev2,dev,not in v1 cohort,1,4,1,4,0,4
+TB_TB_213,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_214,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_215,0,2018-02,dev2,dev,dev,1,0,2,3,0,3
+TB_TB_216,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_217,0,2018-03,dev2,dev,dev,1,3,2,2,4,4
+TB_TB_218,0,2017-12,dev2,dev,not in v1 cohort,1,1,4,3,1,4
+TB_TB_219,0,2018-01,dev2,dev,not in v1 cohort,1,0,0,4,2,4
+TB_TB_220,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_221,0,2018-01,dev2,dev,not in v1 cohort,1,4,0,1,1,3
+TB_TB_222,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_223,0,2018-03,dev2,dev,not in v1 cohort,1,4,4,3,4,0
+TB_TB_224,0,2018-01,dev2,dev,not in v1 cohort,1,1,2,0,1,2
+TB_TB_225,0,2018-08,dev2,dev,not in v1 cohort,1,1,2,0,4,2
+TB_TB_226,0,2018-05,dev2,dev,not in v1 cohort,1,0,3,2,1,4
+TB_TB_227,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_228,0,2018-03,dev2,dev,not in v1 cohort,1,4,1,3,1,0
+TB_TB_229,0,2018-05,dev2,dev,dev,1,0,3,4,0,0
+TB_TB_230,0,2018-06,dev2,dev,not in v1 cohort,1,0,3,2,1,1
+TB_TB_231,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_232,0,2018-02,dev2,dev,not in v1 cohort,1,4,1,4,1,2
+TB_TB_233,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_234,0,2017-12,dev2,dev,not in v1 cohort,1,1,3,1,0,4
+TB_TB_235,0,2018-02,dev2,dev,not in v1 cohort,1,3,4,2,3,0
+TB_TB_236,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_237,0,2018-01,dev2,dev,not in v1 cohort,1,1,2,2,4,4
+TB_TB_238,0,2018-08,dev2,dev,not in v1 cohort,1,3,0,2,2,0
+TB_TB_239,0,2018-02,dev2,dev,not in v1 cohort,1,3,2,4,3,2
+TB_TB_240,0,2018-07,dev2,dev,dev,1,1,4,1,2,3
+TB_TB_241,0,2018-08,dev2,dev,dev,1,4,0,1,4,0
+TB_TB_242,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_243,0,2018-04,dev2,dev,not in v1 cohort,1,4,2,0,3,2
+TB_TB_244,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_245,0,2017-12,dev2,dev,not in v1 cohort,1,3,2,0,4,0
+TB_TB_246,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_247,0,2018-04,dev2,dev,not in v1 cohort,1,3,1,0,1,1
+TB_TB_248,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_249,0,2018-02,dev2,dev,not in v1 cohort,1,4,1,4,2,2
+TB_TB_250,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_251,0,2018-05,dev2,dev,not in v1 cohort,1,3,4,2,4,3
+TB_TB_252,0,2018-01,dev2,dev,not in v1 cohort,1,0,4,2,4,0
+TB_TB_253,0,2018-08,dev2,dev,not in v1 cohort,1,2,0,3,2,2
+TB_TB_254,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_255,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_256,0,2018-08,dev2,dev,not in v1 cohort,1,2,4,3,3,3
+TB_TB_257,0,2018-05,dev2,dev,not in v1 cohort,1,2,2,1,2,3
+TB_TB_258,0,2018-03,dev2,dev,not in v1 cohort,1,4,4,2,2,4
+TB_TB_259,0,2018-02,dev2,dev,not in v1 cohort,1,3,4,3,1,4
+TB_TB_260,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_261,0,2018-02,dev2,dev,not in v1 cohort,1,0,0,2,4,2
+TB_TB_262,0,2018-02,dev2,dev,not in v1 cohort,1,1,3,1,4,1
+TB_TB_263,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_264,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_265,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_266,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_267,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_268,0,2018-04,dev2,dev,not in v1 cohort,1,2,0,3,0,1
+TB_TB_269,0,2017-08,dev2,dev,not in v1 cohort,1,4,2,1,3,1
+TB_TB_270,0,2018-04,dev2,dev,not in v1 cohort,1,1,3,1,0,2
+TB_TB_271,0,2017-11,dev2,dev,not in v1 cohort,1,4,4,2,1,0
+TB_TB_272,0,2018-06,dev2,dev,not in v1 cohort,1,1,2,2,1,1
+TB_TB_273,0,2018-02,dev2,dev,not in v1 cohort,1,3,4,0,1,2
+TB_TB_274,0,2018-01,dev2,dev,not in v1 cohort,1,2,2,2,0,3
+TB_TB_275,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_276,0,2018-07,dev2,dev,not in v1 cohort,1,2,3,1,1,4
+TB_TB_277,0,2018-02,dev2,dev,not in v1 cohort,1,1,4,4,1,3
+TB_TB_278,0,2018-03,dev2,dev,dev,1,4,3,0,2,0
+TB_TB_279,0,2018-07,dev2,dev,not in v1 cohort,1,1,2,1,4,2
+TB_TB_280,0,2018-01,dev2,dev,not in v1 cohort,1,3,0,4,0,1
+TB_TB_281,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_282,0,2018-03,dev2,dev,not in v1 cohort,1,1,1,4,3,2
+TB_TB_283,0,2018-04,dev2,dev,not in v1 cohort,1,0,0,4,1,3
+TB_TB_284,0,2018-01,dev2,dev,not in v1 cohort,1,1,1,0,4,3
+TB_TB_286,0,2018-03,dev2,dev,not in v1 cohort,1,3,3,0,0,0
+TB_TB_287,0,2018-02,dev2,dev,not in v1 cohort,1,2,3,0,3,2
+TB_TB_288,0,2018-02,dev2,dev,dev,1,4,4,0,2,3
+TB_TB_289,0,2017-10,dev2,dev,not in v1 cohort,1,0,3,3,0,4
+TB_TB_290,0,2018-05,dev2,dev,not in v1 cohort,1,3,0,2,0,1
+TB_TB_291,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_292,0,2018-03,dev2,dev,not in v1 cohort,1,1,3,3,4,4
+TB_TB_293,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_294,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_295,0,2017-12,dev2,dev,not in v1 cohort,1,4,0,0,2,4
+TB_TB_296,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_297,0,2018-05,dev2,dev,not in v1 cohort,1,1,3,2,3,1
+TB_TB_298,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_299,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_300,0,2018-03,dev2,dev,not in v1 cohort,1,0,1,0,3,4
+TB_TB_301,0,2018-01,dev2,dev,not in v1 cohort,1,0,2,0,1,2
+TB_TB_302,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_303,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_304,0,2018-01,dev2,dev,not in v1 cohort,1,0,4,2,0,4
+TB_TB_305,0,2018-03,dev2,dev,not in v1 cohort,1,2,0,2,4,0
+TB_TB_306,0,2018-01,dev2,dev,dev,1,0,3,0,1,0
+TB_TB_307,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_308,0,2017-12,dev2,dev,dev,1,1,0,2,0,2
+TB_TB_309,0,2017-05,dev2,dev,not in v1 cohort,1,4,2,3,3,4
+TB_TB_310,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_311,0,2017-02,dev2,dev,not in v1 cohort,1,0,3,4,4,0
+TB_TB_312,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_313,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_314,0,2018-03,dev2,dev,not in v1 cohort,1,3,2,2,1,3
+TB_TB_315,0,2018-04,dev2,dev,not in v1 cohort,1,2,4,4,2,2
+TB_TB_316,0,2018-04,dev2,dev,not in v1 cohort,1,2,3,1,2,1
+TB_TB_317,0,2018-08,dev2,dev,not in v1 cohort,1,2,4,1,3,3
+TB_TB_318,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_319,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_320,0,2018-06,dev2,dev,not in v1 cohort,1,2,0,2,3,3
+TB_TB_321,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_322,0,2018-07,dev2,dev,dev,1,1,1,1,2,2
+TB_TB_324,0,2018-06,dev2,dev,not in v1 cohort,1,4,3,1,3,2
+TB_TB_326,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_327,0,2017-11,dev2,dev,not in v1 cohort,1,2,3,3,2,0
+TB_TB_328,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_329,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_330,0,2017-10,dev2,dev,dev,1,1,4,2,2,2
+TB_TB_331,0,2018-01,dev2,dev,not in v1 cohort,1,3,0,1,2,3
+TB_TB_332,0,2018-08,dev2,dev,not in v1 cohort,1,3,4,2,4,4
+TB_TB_334,0,2018-02,dev2,dev,not in v1 cohort,1,4,0,2,3,4
+TB_TB_335,0,2017-11,dev2,dev,not in v1 cohort,1,3,2,3,4,2
+TB_TB_336,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_337,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_338,0,2018-05,dev2,dev,not in v1 cohort,1,0,0,3,1,3
+TB_TB_339,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_340,0,2018-03,dev2,dev,not in v1 cohort,1,0,1,4,2,2
+TB_TB_341,0,2018-05,dev2,dev,not in v1 cohort,1,0,0,1,2,2
+TB_TB_342,0,2019-04,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_343,0,2018-03,dev2,dev,not in v1 cohort,1,1,1,1,0,1
+TB_TB_344,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_345,0,2018-07,dev2,dev,not in v1 cohort,1,3,0,4,1,2
+TB_TB_346,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_347,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_348,0,2018-08,dev2,dev,not in v1 cohort,1,0,3,2,1,0
+TB_TB_349,0,2018-04,dev2,dev,not in v1 cohort,1,1,0,4,4,4
+TB_TB_350,0,2018-02,dev2,dev,dev,1,0,2,3,2,0
+TB_TB_351,0,2017-12,dev2,dev,not in v1 cohort,1,1,3,1,4,2
+TB_TB_352,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_353,0,2018-01,dev2,dev,not in v1 cohort,1,4,4,4,0,0
+TB_TB_354,0,2018-06,dev2,dev,not in v1 cohort,1,1,4,3,4,0
+TB_TB_355,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_356,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_357,0,2017-12,dev2,dev,not in v1 cohort,1,0,3,0,3,3
+TB_TB_358,0,2018-05,dev2,dev,not in v1 cohort,1,4,4,3,4,2
+TB_TB_359,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_360,0,2019-03,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_361,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_362,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_363,0,2018-03,dev2,dev,not in v1 cohort,1,2,1,4,3,1
+TB_TB_364,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_365,0,2018-06,dev2,dev,dev,1,2,1,3,2,1
+TB_TB_367,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_368,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_369,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_370,0,2018-04,dev2,dev,not in v1 cohort,1,2,1,2,2,1
+TB_TB_371,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_372,0,2018-04,dev2,dev,dev,1,2,1,4,3,0
+TB_TB_373,0,2017-11,dev2,dev,not in v1 cohort,1,0,4,0,0,3
+TB_TB_374,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_375,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_376,0,2018-02,dev2,dev,not in v1 cohort,1,3,3,0,4,1
+TB_TB_377,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_378,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_379,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_380,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_381,0,2018-05,dev2,dev,not in v1 cohort,1,0,2,1,0,2
+TB_TB_382,0,2018-07,dev2,dev,not in v1 cohort,1,0,4,1,3,3
+TB_TB_383,0,2018-04,dev2,dev,not in v1 cohort,1,4,2,0,1,2
+TB_TB_384,0,2018-01,dev2,dev,dev,1,1,0,3,3,1
+TB_TB_385,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_386,0,2018-05,dev2,dev,not in v1 cohort,1,1,4,0,4,1
+TB_TB_387,0,2018-04,dev2,dev,not in v1 cohort,1,2,3,3,3,0
+TB_TB_389,0,2017-12,dev2,dev,not in v1 cohort,1,3,3,1,0,1
+TB_TB_390,0,2018-03,dev2,dev,not in v1 cohort,1,1,2,4,1,0
+TB_TB_391,0,2018-02,dev2,dev,not in v1 cohort,1,1,0,4,2,2
+TB_TB_394,0,2017-11,dev2,dev,not in v1 cohort,1,4,2,2,3,0
+TB_TB_395,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_396,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_397,0,2018-03,dev2,dev,not in v1 cohort,1,2,2,0,3,2
+TB_TB_398,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_399,0,2018-04,dev2,dev,not in v1 cohort,1,3,1,1,1,3
+TB_TB_400,0,2018-04,dev2,dev,not in v1 cohort,1,3,3,4,2,3
+TB_TB_401,0,2018-07,dev2,dev,not in v1 cohort,1,4,0,2,0,2
+TB_TB_402,0,2017-12,dev2,dev,not in v1 cohort,1,0,2,2,1,0
+TB_TB_403,0,2018-01,dev2,dev,dev,1,1,1,1,3,0
+TB_TB_404,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_405,0,2018-03,dev2,dev,not in v1 cohort,1,0,4,1,3,1
+TB_TB_406,0,2018-05,dev2,dev,dev,1,4,2,1,3,2
+TB_TB_407,0,2018-05,dev2,dev,not in v1 cohort,1,2,4,2,1,0
+TB_TB_408,0,2018-04,dev2,dev,not in v1 cohort,1,2,4,3,1,3
+TB_TB_409,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_410,0,2018-04,dev2,dev,not in v1 cohort,1,1,4,0,2,0
+TB_TB_411,0,2018-04,dev2,dev,not in v1 cohort,1,0,3,3,0,0
+TB_TB_412,0,2017-12,dev2,dev,not in v1 cohort,1,4,0,4,3,3
+TB_TB_413,0,2018-02,dev2,dev,dev,1,3,4,4,4,2
+TB_TB_414,0,2018-01,dev2,dev,not in v1 cohort,1,1,0,2,4,0
+TB_TB_415,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_416,0,2017-12,dev2,dev,dev,1,2,3,3,2,1
+TB_TB_417,0,2018-03,dev2,dev,not in v1 cohort,1,0,1,2,0,4
+TB_TB_418,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_419,0,2018-07,dev2,dev,not in v1 cohort,1,1,0,0,1,4
+TB_TB_420,0,2018-01,dev2,dev,not in v1 cohort,1,2,1,4,2,1
+TB_TB_421,0,2018-05,dev2,dev,not in v1 cohort,1,3,4,4,4,1
+TB_TB_422,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_423,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_424,0,2018-03,dev2,dev,dev,1,3,3,0,4,0
+TB_TB_425,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_426,0,2018-08,dev2,dev,not in v1 cohort,1,3,1,0,1,4
+TB_TB_427,0,2018-05,dev2,dev,not in v1 cohort,1,3,4,1,1,2
+TB_TB_428,0,2018-01,dev2,dev,not in v1 cohort,1,2,4,1,1,2
+TB_TB_429,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_430,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_431,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_432,0,2018-05,dev2,dev,not in v1 cohort,1,2,4,3,2,0
+TB_TB_433,0,2018-06,dev2,dev,not in v1 cohort,1,2,4,4,0,0
+TB_TB_434,0,2018-04,dev2,dev,dev,1,0,2,3,3,2
+TB_TB_435,0,2018-04,dev2,dev,not in v1 cohort,1,2,2,4,4,3
+TB_TB_436,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_437,0,2018-08,dev2,dev,not in v1 cohort,1,0,0,4,4,3
+TB_TB_438,0,2017-12,dev2,dev,not in v1 cohort,1,0,1,0,1,4
+TB_TB_439,0,2018-05,dev2,dev,not in v1 cohort,1,4,3,2,3,1
+TB_TB_440,0,2018-06,dev2,dev,not in v1 cohort,1,0,3,1,3,1
+TB_TB_441,0,2018-04,dev2,dev,not in v1 cohort,1,2,0,3,0,1
+TB_TB_442,0,2018-02,dev2,dev,not in v1 cohort,1,3,2,1,0,1
+TB_TB_443,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_444,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_445,0,2018-06,dev2,dev,not in v1 cohort,1,2,0,2,0,3
+TB_TB_446,0,2018-06,dev2,dev,not in v1 cohort,1,4,2,3,0,3
+TB_TB_447,0,2017-12,dev2,dev,not in v1 cohort,1,3,0,0,4,0
+TB_TB_448,0,2018-02,dev2,dev,not in v1 cohort,1,2,1,2,4,4
+TB_TB_450,0,2018-01,dev2,dev,not in v1 cohort,1,2,4,1,0,3
+TB_TB_451,0,2018-05,dev2,dev,not in v1 cohort,1,3,1,0,2,4
+TB_TB_452,0,2018-07,dev2,dev,not in v1 cohort,1,2,4,2,4,1
+TB_TB_453,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_454,0,2018-02,dev2,dev,not in v1 cohort,1,0,1,2,4,1
+TB_TB_455,0,2017-11,dev2,dev,not in v1 cohort,1,2,3,3,0,4
+TB_TB_456,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_457,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_458,0,2018-02,dev2,dev,not in v1 cohort,1,0,3,1,2,0
+TB_TB_459,0,2018-06,dev2,dev,not in v1 cohort,1,0,2,4,1,3
+TB_TB_460,0,2017-11,dev2,dev,not in v1 cohort,1,2,1,0,3,1
+TB_TB_461,0,2018-03,dev2,dev,not in v1 cohort,1,3,1,3,0,3
+TB_TB_463,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_464,0,2017-09,dev2,dev,not in v1 cohort,1,4,2,4,4,2
+TB_TB_465,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_466,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_467,0,2018-05,dev2,dev,not in v1 cohort,1,2,0,1,3,2
+TB_TB_468,0,2018-04,dev2,dev,not in v1 cohort,1,0,1,4,0,1
+TB_TB_469,0,2018-05,dev2,dev,not in v1 cohort,1,2,2,0,0,4
+TB_TB_470,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_471,0,2018-05,dev2,dev,not in v1 cohort,1,4,4,4,4,4
+TB_TB_472,0,2018-05,dev2,dev,not in v1 cohort,1,4,1,4,2,3
+TB_TB_473,0,2018-01,dev2,dev,dev,1,2,3,4,4,4
+TB_TB_474,0,2018-04,dev2,dev,not in v1 cohort,1,4,0,0,2,3
+TB_TB_476,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_477,0,2018-04,dev2,dev,dev,1,2,4,0,2,1
+TB_TB_478,0,2018-04,dev2,dev,not in v1 cohort,1,4,2,4,2,3
+TB_TB_479,0,2018-04,dev2,dev,dev,1,3,1,0,2,2
+TB_TB_480,0,2018-05,dev2,dev,not in v1 cohort,1,1,2,0,3,3
+TB_TB_481,0,2017-12,dev2,dev,not in v1 cohort,1,4,1,4,1,3
+TB_TB_482,0,2018-03,dev2,dev,not in v1 cohort,1,1,4,0,0,1
+TB_TB_483,0,2018-03,dev2,dev,not in v1 cohort,1,2,3,0,0,2
+TB_TB_484,0,2018-05,dev2,dev,not in v1 cohort,1,4,3,0,2,1
+TB_TB_485,0,2018-02,dev2,dev,not in v1 cohort,1,3,0,4,4,0
+TB_TB_486,0,2018-04,dev2,dev,dev,1,1,4,0,0,0
+TB_TB_487,0,2018-02,dev2,dev,not in v1 cohort,1,2,1,4,2,4
+TB_TB_488,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_489,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_490,0,2018-01,dev2,dev,not in v1 cohort,1,2,0,2,3,4
+TB_TB_491,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_492,0,2017-11,dev2,dev,not in v1 cohort,1,1,2,4,3,3
+TB_TB_493,0,2017-12,dev2,dev,dev,1,3,1,4,1,1
+TB_TB_494,0,2018-02,dev2,dev,not in v1 cohort,1,2,1,4,0,3
+TB_TB_495,0,2017-12,dev2,dev,dev,1,4,2,4,0,2
+TB_TB_496,0,2018-01,dev2,dev,not in v1 cohort,1,4,0,0,1,4
+TB_TB_498,0,2018-06,dev2,dev,not in v1 cohort,1,1,3,0,0,4
+TB_TB_501,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_502,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_503,0,2018-05,dev2,dev,not in v1 cohort,1,2,3,3,3,2
+TB_TB_504,0,2018-04,dev2,dev,not in v1 cohort,1,0,1,2,2,2
+TB_TB_505,0,2018-05,dev2,dev,not in v1 cohort,1,2,2,0,1,4
+TB_TB_506,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_507,0,2018-03,dev2,dev,not in v1 cohort,1,3,0,1,4,0
+TB_TB_508,0,2018-03,dev2,dev,not in v1 cohort,1,2,3,2,2,0
+TB_TB_509,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_510,0,2018-04,dev2,dev,dev,1,1,1,2,1,2
+TB_TB_511,0,2018-04,dev2,dev,not in v1 cohort,1,2,3,1,3,1
+TB_TB_512,0,2018-04,dev2,dev,not in v1 cohort,1,3,4,1,0,0
+TB_TB_513,0,2017-12,dev2,dev,not in v1 cohort,1,1,4,2,3,0
+TB_TB_514,0,2018-03,dev2,dev,not in v1 cohort,1,2,0,3,1,3
+TB_TB_515,0,2018-03,dev2,dev,not in v1 cohort,1,1,4,2,2,2
+TB_TB_516,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_517,0,2018-08,dev2,dev,not in v1 cohort,1,0,4,3,0,1
+TB_TB_518,0,2018-03,dev2,dev,dev,1,0,4,0,2,3
+TB_TB_519,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_520,0,2018-06,dev2,dev,not in v1 cohort,1,1,4,2,4,1
+TB_TB_521,0,2018-03,dev2,dev,not in v1 cohort,1,1,2,3,4,4
+TB_TB_522,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_523,0,2018-04,dev2,dev,not in v1 cohort,1,3,0,2,4,3
+TB_TB_524,0,2018-03,dev2,dev,not in v1 cohort,1,4,4,3,0,0
+TB_TB_525,0,2018-03,dev2,dev,not in v1 cohort,1,2,0,2,3,3
+TB_TB_526,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_527,0,2018-04,dev2,dev,not in v1 cohort,1,2,3,3,3,2
+TB_TB_528,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_529,0,2018-01,dev2,dev,not in v1 cohort,1,3,2,0,3,4
+TB_TB_531,0,2018-06,dev2,dev,not in v1 cohort,1,0,3,4,1,4
+TB_TB_532,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_533,0,2018-05,dev2,dev,not in v1 cohort,1,1,1,4,2,0
+TB_TB_534,0,2018-02,dev2,dev,not in v1 cohort,1,3,3,3,2,4
+TB_TB_535,0,2018-01,dev2,dev,dev,1,1,2,3,1,0
+TB_TB_536,0,2017-11,dev2,dev,not in v1 cohort,1,1,3,1,3,2
+TB_TB_537,0,2017-11,dev2,dev,not in v1 cohort,1,4,4,3,1,4
+TB_TB_538,0,2017-11,dev2,dev,not in v1 cohort,1,1,2,3,4,4
+TB_TB_539,0,2017-12,dev2,dev,not in v1 cohort,1,4,4,4,3,1
+TB_TB_540,0,2017-12,dev2,dev,not in v1 cohort,1,0,0,2,4,4
+TB_TB_541,0,2018-03,dev2,dev,not in v1 cohort,1,4,2,0,1,2
+TB_TB_542,0,2017-12,dev2,dev,not in v1 cohort,1,4,2,2,0,4
+TB_TB_543,0,2018-03,dev2,dev,not in v1 cohort,1,1,0,0,3,2
+TB_TB_544,0,2018-01,dev2,dev,not in v1 cohort,1,0,0,2,0,2
+TB_TB_545,0,2018-05,dev2,dev,not in v1 cohort,1,0,1,3,1,4
+TB_TB_547,0,2018-08,dev2,dev,not in v1 cohort,1,0,3,0,1,1
+TB_TB_548,0,2018-03,dev2,dev,not in v1 cohort,1,0,4,4,0,4
+TB_TB_549,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_550,0,2017-11,dev2,dev,not in v1 cohort,1,0,2,2,1,1
+TB_TB_551,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_552,0,2018-08,dev2,dev,not in v1 cohort,1,2,2,1,0,3
+TB_TB_553,0,2018-01,dev2,dev,not in v1 cohort,1,3,1,2,4,4
+TB_TB_554,0,2017-10,dev2,dev,not in v1 cohort,1,4,0,0,3,0
+TB_TB_555,0,2017-12,dev2,dev,not in v1 cohort,1,2,3,4,2,0
+TB_TB_556,0,2018-01,dev2,dev,not in v1 cohort,1,4,1,4,3,0
+TB_TB_557,0,2018-03,dev2,dev,not in v1 cohort,1,2,1,3,3,1
+TB_TB_558,0,2017-12,dev2,dev,not in v1 cohort,1,3,2,3,4,2
+TB_TB_559,0,2018-06,dev2,dev,not in v1 cohort,1,2,1,2,4,3
+TB_TB_560,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_561,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_562,0,2018-06,dev2,dev,not in v1 cohort,1,3,0,0,4,4
+TB_TB_563,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_564,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_565,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_566,0,2018-05,dev2,dev,not in v1 cohort,1,4,0,1,4,0
+TB_TB_567,0,2018-04,dev2,dev,not in v1 cohort,1,4,3,0,1,4
+TB_TB_568,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_569,0,2018-04,dev2,dev,not in v1 cohort,1,0,3,1,4,0
+TB_TB_570,0,2018-08,dev2,dev,not in v1 cohort,1,0,1,4,3,0
+TB_TB_571,0,2018-04,dev2,dev,dev,1,0,4,2,4,3
+TB_TB_572,0,2018-05,dev2,dev,not in v1 cohort,1,4,0,4,1,0
+TB_TB_573,0,2017-12,dev2,dev,not in v1 cohort,1,1,1,1,0,1
+TB_TB_574,0,2018-01,dev2,dev,not in v1 cohort,1,0,3,4,3,1
+TB_TB_575,0,2017-09,dev2,dev,not in v1 cohort,1,2,4,0,1,4
+TB_TB_576,0,2017-12,dev2,dev,not in v1 cohort,1,3,1,4,4,0
+TB_TB_577,0,2019-03,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_578,0,2017-11,dev2,dev,not in v1 cohort,1,0,1,2,3,3
+TB_TB_579,0,2018-05,dev2,dev,not in v1 cohort,1,1,3,0,0,2
+TB_TB_580,0,2018-05,dev2,dev,dev,1,3,2,1,4,1
+TB_TB_581,0,2018-04,dev2,dev,dev,1,0,1,0,0,4
+TB_TB_582,0,2018-07,dev2,dev,not in v1 cohort,1,0,1,3,0,0
+TB_TB_583,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_584,0,2019-01,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_585,0,2018-01,dev2,dev,not in v1 cohort,1,1,0,3,0,0
+TB_TB_586,0,2018-03,dev2,dev,not in v1 cohort,1,2,1,0,0,3
+TB_TB_587,0,2018-01,dev2,dev,not in v1 cohort,1,1,2,4,3,3
+TB_TB_588,0,2017-11,dev2,dev,not in v1 cohort,1,4,0,1,4,0
+TB_TB_589,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_590,0,2018-04,dev2,dev,not in v1 cohort,1,4,0,3,4,4
+TB_TB_591,0,2017-11,dev2,dev,not in v1 cohort,1,0,4,4,3,4
+TB_TB_592,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_593,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_594,0,2018-01,dev2,dev,not in v1 cohort,1,2,3,3,3,2
+TB_TB_595,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_596,0,2018-03,dev2,dev,not in v1 cohort,1,3,4,4,2,2
+TB_TB_597,0,2018-05,dev2,dev,not in v1 cohort,1,0,3,2,2,2
+TB_TB_598,0,2018-03,dev2,dev,not in v1 cohort,1,3,3,3,2,3
+TB_TB_599,0,2018-04,dev2,dev,not in v1 cohort,1,3,0,1,4,0
+TB_TB_600,0,2018-03,dev2,dev,not in v1 cohort,1,0,3,0,1,0
+TB_TB_601,0,2018-04,dev2,dev,not in v1 cohort,1,3,4,1,4,1
+TB_TB_602,0,2018-04,dev2,dev,not in v1 cohort,1,0,0,2,0,3
+TB_TB_603,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_604,0,2018-04,dev2,dev,not in v1 cohort,1,3,2,3,0,2
+TB_TB_605,0,2017-09,dev2,dev,dev,1,0,3,1,0,1
+TB_TB_606,0,2017-10,dev2,dev,not in v1 cohort,1,3,2,1,1,3
+TB_TB_607,0,2018-07,dev2,dev,dev,1,2,0,0,2,1
+TB_TB_608,0,2017-12,dev2,dev,not in v1 cohort,1,1,2,3,0,1
+TB_TB_609,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_610,0,2018-04,dev2,dev,not in v1 cohort,1,1,4,1,4,1
+TB_TB_611,0,2018-04,dev2,dev,not in v1 cohort,1,0,3,4,2,3
+TB_TB_612,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_613,0,2018-04,dev2,dev,not in v1 cohort,1,4,2,0,1,4
+TB_TB_614,0,2018-04,dev2,dev,not in v1 cohort,1,0,2,1,4,0
+TB_TB_615,0,2018-02,dev2,dev,not in v1 cohort,1,2,3,0,2,3
+TB_TB_616,0,2018-04,dev2,dev,not in v1 cohort,1,0,4,3,3,4
+TB_TB_617,0,2018-05,dev2,dev,not in v1 cohort,1,1,4,3,1,4
+TB_TB_618,0,2018-03,dev2,dev,not in v1 cohort,1,3,3,2,0,1
+TB_TB_619,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_620,0,2018-04,dev2,dev,not in v1 cohort,1,3,4,2,1,0
+TB_TB_621,0,2017-12,dev2,dev,dev,1,0,4,1,3,2
+TB_TB_622,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_623,0,2018-08,dev2,dev,not in v1 cohort,1,3,2,1,1,4
+TB_TB_624,0,2017-12,dev2,dev,not in v1 cohort,1,2,2,3,0,3
+TB_TB_625,0,2018-02,dev2,dev,not in v1 cohort,1,0,2,2,1,4
+TB_TB_626,0,2018-02,dev2,dev,not in v1 cohort,1,4,0,4,1,2
+TB_TB_627,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_628,0,2018-02,dev2,dev,not in v1 cohort,1,4,4,3,4,1
+TB_TB_629,0,2018-03,dev2,dev,not in v1 cohort,1,4,1,3,1,2
+TB_TB_630,0,2018-04,dev2,dev,dev,1,2,2,2,0,3
+TB_TB_631,0,2018-04,dev2,dev,not in v1 cohort,1,3,3,3,3,4
+TB_TB_632,0,2018-06,dev2,dev,not in v1 cohort,1,4,1,4,4,4
+TB_TB_633,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_634,0,2018-06,dev2,dev,not in v1 cohort,1,3,4,3,3,0
+TB_TB_636,0,2018-02,dev2,dev,not in v1 cohort,1,1,3,0,0,1
+TB_TB_637,0,2018-02,dev2,dev,not in v1 cohort,1,1,0,2,0,0
+TB_TB_638,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_639,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_640,0,2018-05,dev2,dev,not in v1 cohort,1,2,1,1,4,4
+TB_TB_641,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_642,0,2018-02,dev2,dev,not in v1 cohort,1,4,2,4,3,4
+TB_TB_643,0,2018-01,dev2,dev,not in v1 cohort,1,0,1,1,4,4
+TB_TB_644,0,2018-01,dev2,dev,not in v1 cohort,1,4,3,1,4,0
+TB_TB_645,0,2017-11,dev2,dev,not in v1 cohort,1,2,1,0,2,0
+TB_TB_646,0,2018-07,dev2,dev,not in v1 cohort,1,2,3,4,0,3
+TB_TB_647,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_648,0,2018-06,dev2,dev,not in v1 cohort,1,1,0,4,4,0
+TB_TB_649,0,2017-11,dev2,dev,not in v1 cohort,1,0,1,1,3,0
+TB_TB_650,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_651,0,2018-04,dev2,dev,not in v1 cohort,1,0,3,2,2,1
+TB_TB_652,0,2018-03,dev2,dev,not in v1 cohort,1,1,2,4,1,0
+TB_TB_653,0,2018-02,dev2,dev,not in v1 cohort,1,2,1,0,1,3
+TB_TB_654,0,2018-02,dev2,dev,not in v1 cohort,1,0,4,1,4,3
+TB_TB_655,0,2018-01,dev2,dev,not in v1 cohort,1,0,4,4,1,1
+TB_TB_656,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_657,0,2018-05,dev2,dev,not in v1 cohort,1,0,1,4,3,2
+TB_TB_658,0,2017-12,dev2,dev,not in v1 cohort,1,0,4,1,2,0
+TB_TB_659,0,2018-05,dev2,dev,not in v1 cohort,1,1,0,2,3,2
+TB_TB_660,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_661,0,2018-03,dev2,dev,not in v1 cohort,1,3,2,3,2,2
+TB_TB_662,0,2018-05,dev2,dev,not in v1 cohort,1,0,3,1,3,1
+TB_TB_663,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_664,0,2018-02,dev2,dev,not in v1 cohort,1,0,0,3,1,2
+TB_TB_665,0,2018-05,dev2,dev,not in v1 cohort,1,3,1,1,0,1
+TB_TB_666,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_667,0,2018-06,dev2,dev,not in v1 cohort,1,4,0,1,4,1
+TB_TB_668,0,2018-06,dev2,dev,not in v1 cohort,1,1,1,0,2,2
+TB_TB_669,0,2018-08,dev2,dev,not in v1 cohort,1,1,4,0,2,2
+TB_TB_670,0,2017-12,dev2,dev,not in v1 cohort,1,1,2,3,3,1
+TB_TB_671,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_672,0,2017-12,dev2,dev,not in v1 cohort,1,4,1,3,2,1
+TB_TB_673,0,2018-01,dev2,dev,dev,1,2,1,3,2,1
+TB_TB_674,0,2018-01,dev2,dev,not in v1 cohort,1,4,0,2,3,0
+TB_TB_675,0,2018-01,dev2,dev,not in v1 cohort,1,3,2,3,2,1
+TB_TB_676,0,2018-02,dev2,dev,dev,1,1,4,2,1,3
+TB_TB_677,0,2017-10,dev2,dev,not in v1 cohort,1,2,1,4,4,1
+TB_TB_678,0,2015-03,dev2,dev,dev,1,3,1,2,2,3
+TB_TB_679,0,2018-03,dev2,dev,not in v1 cohort,1,0,2,3,3,3
+TB_TB_680,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_681,0,2018-03,dev2,dev,not in v1 cohort,1,2,4,0,1,1
+TB_TB_682,0,2018-04,dev2,dev,not in v1 cohort,1,1,1,1,1,0
+TB_TB_684,0,2017-11,dev2,dev,not in v1 cohort,1,4,3,4,0,1
+TB_TB_685,0,2018-07,dev2,dev,not in v1 cohort,1,4,4,0,3,4
+TB_TB_686,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_687,0,2018-02,dev2,dev,not in v1 cohort,1,0,3,1,3,0
+TB_TB_688,0,2018-01,dev2,dev,not in v1 cohort,1,4,2,1,0,3
+TB_TB_689,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_690,0,2018-03,dev2,dev,not in v1 cohort,1,0,1,4,3,1
+TB_TB_691,0,2018-03,dev2,dev,not in v1 cohort,1,2,4,3,3,0
+TB_TB_693,0,2018-07,dev2,dev,not in v1 cohort,1,0,2,3,4,0
+TB_TB_694,0,2018-03,dev2,dev,not in v1 cohort,1,2,4,1,3,2
+TB_TB_696,0,2018-04,dev2,dev,not in v1 cohort,1,3,2,2,4,0
+TB_TB_697,0,2017-11,dev2,dev,not in v1 cohort,1,3,3,4,4,3
+TB_TB_699,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_700,0,2018-04,dev2,dev,not in v1 cohort,1,4,4,3,3,3
+TB_TB_701,0,2017-12,dev2,dev,not in v1 cohort,1,2,3,4,1,2
+TB_TB_702,0,2018-02,dev2,dev,dev,1,2,1,2,4,3
+TB_TB_703,0,2018-03,dev2,dev,dev,1,0,4,0,2,1
+TB_TB_704,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_705,0,2017-12,dev2,dev,not in v1 cohort,1,0,2,1,1,3
+TB_TB_706,0,2018-03,dev2,dev,dev,1,4,2,2,0,1
+TB_TB_707,0,2018-08,dev2,dev,not in v1 cohort,1,1,1,2,2,2
+TB_TB_708,0,2018-07,dev2,dev,not in v1 cohort,1,4,3,4,2,0
+TB_TB_709,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_710,0,2017-11,dev2,dev,not in v1 cohort,1,2,0,1,2,3
+TB_TB_711,0,2018-02,dev2,dev,not in v1 cohort,1,1,2,2,2,2
+TB_TB_712,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_713,0,2017-08,dev2,dev,not in v1 cohort,1,1,4,3,0,2
+TB_TB_714,0,2018-01,dev2,dev,not in v1 cohort,1,4,4,4,1,1
+TB_TB_715,0,2018-02,dev2,dev,not in v1 cohort,1,2,1,3,0,3
+TB_TB_716,0,2018-06,dev2,dev,dev,1,2,1,4,2,2
+TB_TB_717,0,2017-12,dev2,dev,not in v1 cohort,1,3,3,3,2,1
+TB_TB_718,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_719,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_720,0,2017-11,dev2,dev,not in v1 cohort,1,4,4,3,4,2
+TB_TB_721,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_722,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_723,0,2017-11,dev2,dev,not in v1 cohort,1,1,0,1,0,3
+TB_TB_724,0,2018-03,dev2,dev,dev,1,3,0,2,2,3
+TB_TB_725,0,2018-08,dev2,dev,not in v1 cohort,1,4,1,3,2,1
+TB_TB_726,0,2018-03,dev2,dev,not in v1 cohort,1,4,3,1,3,1
+TB_TB_727,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_728,0,2018-04,dev2,dev,dev,1,1,1,1,0,4
+TB_TB_729,0,2017-08,dev2,dev,not in v1 cohort,1,2,0,2,2,0
+TB_TB_730,0,2017-11,dev2,dev,not in v1 cohort,1,2,1,2,4,1
+TB_TB_731,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_733,0,2018-01,dev2,dev,not in v1 cohort,1,1,4,0,4,2
+TB_TB_734,0,2018-03,dev2,dev,not in v1 cohort,1,0,3,3,3,0
+TB_TB_735,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_736,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_737,0,2018-03,dev2,dev,not in v1 cohort,1,3,2,2,4,2
+TB_TB_738,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_739,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_740,0,2018-04,dev2,dev,dev,1,0,2,3,1,0
+TB_TB_741,0,2018-05,dev2,dev,not in v1 cohort,1,1,3,2,0,3
+TB_TB_742,0,2018-04,dev2,dev,not in v1 cohort,1,1,2,4,3,1
+TB_TB_743,0,2017-11,dev2,dev,not in v1 cohort,1,0,1,1,2,2
+TB_TB_744,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_745,0,2018-03,dev2,dev,not in v1 cohort,1,4,0,3,2,3
+TB_TB_746,0,2018-01,dev2,dev,not in v1 cohort,1,2,3,1,0,1
+TB_TB_747,0,2018-03,dev2,dev,not in v1 cohort,1,3,4,4,0,1
+TB_TB_748,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_749,0,2018-05,dev2,dev,not in v1 cohort,1,0,4,0,1,3
+TB_TB_750,0,2018-03,dev2,dev,not in v1 cohort,1,2,4,4,4,4
+TB_TB_751,0,2018-01,dev2,dev,not in v1 cohort,1,4,3,0,2,2
+TB_TB_752,0,2018-04,dev2,dev,not in v1 cohort,1,0,0,2,3,3
+TB_TB_753,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_754,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_755,0,2017-11,dev2,dev,not in v1 cohort,1,0,3,0,0,1
+TB_TB_756,0,2018-08,dev2,dev,not in v1 cohort,1,3,0,3,3,3
+TB_TB_757,0,2018-04,dev2,dev,not in v1 cohort,1,2,3,1,1,2
+TB_TB_758,0,2018-03,dev2,dev,not in v1 cohort,1,1,1,4,1,4
+TB_TB_760,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_761,0,2018-03,dev2,dev,not in v1 cohort,1,3,3,4,4,3
+TB_TB_762,0,2018-04,dev2,dev,not in v1 cohort,1,4,2,1,0,0
+TB_TB_763,0,2017-11,dev2,dev,not in v1 cohort,1,1,4,1,3,4
+TB_TB_764,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_765,0,2018-03,dev2,dev,not in v1 cohort,1,1,2,1,1,2
+TB_TB_766,0,2018-06,dev2,dev,not in v1 cohort,1,2,0,1,2,3
+TB_TB_767,0,2017-09,dev2,dev,not in v1 cohort,1,1,0,3,3,0
+TB_TB_768,0,2018-12,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_769,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_770,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_771,0,2018-03,dev2,dev,not in v1 cohort,1,2,3,1,0,1
+TB_TB_772,0,2018-05,dev2,dev,not in v1 cohort,1,2,1,0,0,4
+TB_TB_773,0,2018-04,dev2,dev,not in v1 cohort,1,4,4,0,4,4
+TB_TB_774,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_775,0,2018-05,dev2,dev,not in v1 cohort,1,2,3,2,0,4
+TB_TB_776,0,2018-03,dev2,dev,not in v1 cohort,1,2,2,1,3,1
+TB_TB_777,0,2018-03,dev2,dev,not in v1 cohort,1,1,3,1,0,4
+TB_TB_778,0,2018-05,dev2,dev,not in v1 cohort,1,3,3,0,2,3
+TB_TB_779,0,2018-03,dev2,dev,not in v1 cohort,1,4,1,1,0,4
+TB_TB_780,0,2018-09,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_781,0,2018-05,dev2,dev,dev,1,4,4,3,3,3
+TB_TB_782,0,2018-03,dev2,dev,not in v1 cohort,1,1,0,3,2,0
+TB_TB_783,0,2018-02,dev2,dev,dev,1,2,2,1,1,1
+TB_TB_784,0,2018-03,dev2,dev,not in v1 cohort,1,0,0,1,4,4
+TB_TB_786,0,2018-03,dev2,dev,dev,1,4,0,4,0,4
+TB_TB_787,0,2018-03,dev2,dev,not in v1 cohort,1,1,2,0,3,2
+TB_TB_788,0,2017-12,dev2,dev,not in v1 cohort,1,2,3,2,2,3
+TB_TB_791,0,2018-01,dev2,dev,not in v1 cohort,1,0,4,1,4,4
+TB_TB_792,0,2018-01,dev2,dev,not in v1 cohort,1,3,0,3,2,2
+TB_TB_793,0,2018-03,dev2,dev,not in v1 cohort,1,0,0,4,1,3
+TB_TB_794,0,2018-02,dev2,dev,not in v1 cohort,1,1,2,0,0,0
+TB_TB_795,0,2017-11,dev2,dev,not in v1 cohort,1,1,3,4,4,4
+TB_TB_796,0,2017-11,dev2,dev,not in v1 cohort,1,3,0,0,1,4
+TB_TB_797,0,2018-02,dev2,dev,dev,1,3,4,1,4,1
+TB_TB_798,0,2018-01,dev2,dev,dev,1,3,1,3,1,1
+TB_TB_799,0,2018-09,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_800,0,2018-02,dev2,dev,not in v1 cohort,1,3,1,3,3,0
+TB_TB_801,0,2017-11,dev2,dev,not in v1 cohort,1,1,2,2,4,3
+TB_TB_802,0,2018-06,dev2,dev,not in v1 cohort,1,3,4,1,0,2
+TB_TB_803,0,2018-03,dev2,dev,not in v1 cohort,1,4,3,1,1,1
+TB_TB_804,0,2018-02,dev2,dev,not in v1 cohort,1,0,2,3,3,4
+TB_TB_805,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_806,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_807,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_808,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_809,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_810,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_811,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_812,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_813,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_814,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_815,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_816,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_817,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_818,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_819,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_820,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_821,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_822,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_823,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_824,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_825,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_826,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_827,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_828,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_829,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_830,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_831,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_832,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_833,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_834,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_835,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_836,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_837,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_838,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_839,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_840,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_841,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_842,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_843,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_844,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_845,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_846,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_847,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_848,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_849,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_850,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_851,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_852,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_853,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_854,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_855,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_856,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_857,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_858,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_859,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_860,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_861,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_862,0,2018-10,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_863,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_864,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_865,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_866,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_867,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_868,0,2018-12,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_869,0,2018-10,test2,test,locked_test,0,-1,-1,-1,-1,-1
+TB_TB_870,0,2018-11,test2,test,not in v1 cohort,1,-1,-1,-1,-1,-1
+TB_TB_871,0,2018-11,test2,test,locked_test,0,-1,-1,-1,-1,-1

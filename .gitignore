@@ -1,0 +1,15 @@
+# environment and local settings
+.venv/
+.env
+# big or regenerable artefacts (patches, features, masks, logs, figures)
+output/
+__pycache__/
+*.pyc
+catboost_info/
+*.npz
+*.npy
+*.pt
+*.pth
+# keep the small result files that document the project
+!results/**
+!splits/**

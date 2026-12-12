@@ -1,0 +1,4 @@
+a,b,diff,lo,hi,p
+clinical + 12 lobe features,"clinical (age, sex, 12 symptoms)",0.018900343642611728,-0.036941580756013725,0.07302405498281783,0.476
+clinical + all lobe features (exploratory),"clinical (age, sex, 12 symptoms)",0.027491408934707917,-0.04810996563573877,0.10399484536082466,0.506
+"lobe features, 12 pre-specified","clinical (age, sex, 12 symptoms)",-0.06443298969072164,-0.17358247422680417,0.04295532646048106,0.25
